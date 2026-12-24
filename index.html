@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mangesh Deshpande - Java Backend & Distributed Systems Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Kinetic Boot-Sequence Preloader -->
+    <div id="boot-preloader" class="boot-preloader" aria-hidden="true">
+        <div class="boot-inner">
+            <div class="boot-logo mono">
+                <span class="logo-bracket">&lt;</span>MD<span class="logo-accent">/&gt;</span>
+                <span class="boot-tag">PORTFOLIO_OS v2.6</span>
+            </div>
+            <div class="boot-status-row mono">
+                <span id="boot-log-text">INITIALIZING SPRING &amp; WEBGL CORE...</span>
+                <span id="boot-percent">0%</span>
+            </div>
+            <div class="boot-bar-track">
+                <div id="boot-bar-fill" class="boot-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Desktop Magnetic Cursor -->
+    <div id="cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+    <div id="cursor-ring" class="cursor-ring" aria-hidden="true">
+        <span id="cursor-label" class="cursor-label mono"></span>
+    </div>
+    <!-- Full-Screen 3D WebGL Canvas (Scroll & Mouse Reactive) -->
+    <canvas id="bg-webgl"></canvas>
+    <div class="ambient-vignette"></div>
+
+    <!-- Top Scroll Progress Line -->
+    <div class="scroll-progress-track">
+        <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Floating Glassmorphic HUD Navbar -->
+    <header class="hud-navbar">
+        <a href="#hero" class="nav-logo">
+            <span class="logo-bracket">&lt;</span>MD<span class="logo-accent">/&gt;</span>
+        </a>
+
+        <nav class="nav-links" id="nav-links">
+            <a href="#hero" class="nav-link active" data-section="hero">01. Overview</a>
+            <a href="#skills-stage" class="nav-link" data-section="skills-stage">02. Stack</a>
+            <a href="#experience-stage" class="nav-link" data-section="experience-stage">03. Experience</a>
+            <a href="#projects-stage" class="nav-link" data-section="projects-stage">04. Architecture</a>
+            <a href="#contact-stage" class="nav-link" data-section="contact-stage">05. Connect</a>
+        </nav>
+
+        <div class="nav-right">
+            <span id="webgl-stage-pill" class="stage-pill">CORE // 01</span>
+            <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Toggle Menu">
+                <i class="material-icons">menu</i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer hidden">
+        <a href="#hero" class="mobile-nav-link">01. Overview</a>
+        <a href="#skills-stage" class="mobile-nav-link">02. Stack</a>
+        <a href="#experience-stage" class="mobile-nav-link">03. Experience</a>
+        <a href="#projects-stage" class="mobile-nav-link">04. Architecture</a>
+        <a href="#contact-stage" class="mobile-nav-link">05. Connect</a>
+    </div>
+
+    <!-- Main Scroll Container -->
+    <main id="smooth-content">
+        <!-- ================= SECTION 1: KINETIC HERO ================= -->
+        <section id="hero" class="section hero-section" data-stage="CORE // 01">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <div class="status-badge reveal-fade">
+                        <span class="pulse-dot"></span>
+                        <span id="hero-status-text">OPEN TO BACKEND & FULL-STACK ROLES</span>
+                    </div>
+
+                    <p class="eyebrow mono reveal-fade">HELLO, I AM</p>
+
+                    <h1 class="hero-title" id="hero-name" aria-label="Mangesh Deshpande">
+                        MANGESH DESHPANDE
+                    </h1>
+
+                    <div class="hero-role-line reveal-fade">
+                        <span class="role-prefix mono">&gt;_</span>
+                        <span id="dynamic-role" class="dynamic-role">Java Backend Developer</span>
+                        <span class="cursor-blink">|</span>
+                    </div>
+
+                    <p class="hero-summary reveal-fade">
+                        Backend engineer with <strong>3+ years of experience</strong> architecting resilient enterprise
+                        systems and microservices using <strong>Java, Spring Boot, REST APIs, PostgreSQL</strong>, and
+                        <strong>Spring Security</strong>-focused on high-throughput data workflows, clean domain logic,
+                        and AI-integrated backends.
+                    </p>
+
+                    <div class="hero-cta-group reveal-fade">
+                        <a href="#projects-stage" class="btn primary magnetic-btn">
+                            <span>Explore Architecture</span>
+                            <i class="material-icons">arrow_downward</i>
+                        </a>
+                        <a href="#experience-stage" class="btn secondary magnetic-btn">
+                            <span>Career Timeline</span>
+                            <i class="material-icons">timeline</i>
+                        </a>
+                    </div>
+
+                    <!-- Animated Telemetry Counters -->
+                    <div class="telemetry-strip reveal-fade">
+                        <div class="telemetry-card">
+                            <div class="telemetry-num-row">
+                                <span class="telemetry-num" data-target="3" data-suffix="+">0</span>
+                            </div>
+                            <span class="telemetry-label">Years Enterprise Exp.</span>
+                        </div>
+                        <div class="telemetry-card">
+                            <div class="telemetry-num-row">
+                                <span class="telemetry-num" data-target="15" data-suffix="+">0</span>
+                            </div>
+                            <span class="telemetry-label">Backend & Cloud Tools</span>
+                        </div>
+                        <div class="telemetry-card">
+                            <div class="telemetry-num-row">
+                                <span class="telemetry-num" data-target="9" data-suffix="">0</span>
+                            </div>
+                            <span class="telemetry-label">Agile Squad Scale</span>
+                        </div>
+                        <div class="telemetry-card">
+                            <div class="telemetry-num-row">
+                                <span class="telemetry-num" data-target="100" data-suffix="%">0</span>
+                            </div>
+                            <span class="telemetry-label">DB Validation Integrity</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Interactive 3D HUD Card Preview -->
+                <div class="hero-hud-col reveal-fade">
+                    <div class="glass-hud-card tilt-card" id="hero-system-card">
+                        <div class="hud-card-top">
+                            <span class="mono hud-tag">SYSTEM_TELEMETRY.JSON</span>
+                            <span class="hud-live">LIVE 3D</span>
+                        </div>
+                        <pre class="code-preview mono"><code>{
+  <span class="c-key">"engineer"</span>: <span class="c-str">"Mangesh Deshpande"</span>,
+  <span class="c-key">"core"</span>: [<span class="c-str">"Java 8+"</span>, <span class="c-str">"Spring Boot"</span>, <span class="c-str">"SQL"</span>],
+  <span class="c-key">"architecture"</span>: [
+    <span class="c-str">"RESTful APIs"</span>,
+    <span class="c-str">"Spring Cloud &amp; Eureka"</span>,
+    <span class="c-str">"JWT / RBAC Security"</span>
+  ],
+  <span class="c-key">"databases"</span>: [<span class="c-str">"PostgreSQL"</span>, <span class="c-str">"MySQL"</span>, <span class="c-str">"MongoDB"</span>],
+  <span class="c-key">"ai_integration"</span>: <span class="c-str">"Google Gemini API"</span>
+}</code></pre>
+                        <div class="hud-card-footer mono">
+                            <span>SCROLL TO MORPH 3D CORE</span>
+                            <i class="material-icons">mouse</i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 2: INTERACTIVE 3D TECH STACK MATRIX ================= -->
+        <section id="skills-stage" class="section stage-section" data-stage="STACK // 02">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-kicker mono">02 // TECHNICAL ARSENAL</span>
+                    <h2 class="section-title">Engineered for Scale &amp; Reliability</h2>
+                    <p class="section-sub">Filter by architectural layer to inspect production tooling and morph the 3D
+                        core topology.</p>
+                </div>
+
+                <!-- Domain Filter Tabs -->
+                <div class="skill-filter-bar scroll-reveal" id="skill-filter-bar">
+                    <button type="button" class="skill-tab active" data-category="all" data-color="#38bdf8">
+                        <i class="material-icons">apps</i> All Arsenal
+                    </button>
+                    <button type="button" class="skill-tab" data-category="backend" data-color="#38bdf8">
+                        <i class="material-icons">dns</i> Java &amp; Spring
+                    </button>
+                    <button type="button" class="skill-tab" data-category="distributed" data-color="#10b981">
+                        <i class="material-icons">hub</i> Microservices &amp; AI
+                    </button>
+                    <button type="button" class="skill-tab" data-category="data-ops" data-color="#818cf8">
+                        <i class="material-icons">storage</i> Databases &amp; DevOps
+                    </button>
+                </div>
+
+                <!-- 3D Skill Cards Grid (Populated by JS) -->
+                <div class="skills-3d-grid" id="skills-3d-grid"></div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 3: SCROLL-SCRUBBED CAPGEMINI PIPELINE ================= -->
+        <section id="experience-stage" class="section stage-section" data-stage="WORK // 03">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-kicker mono">03 // PRODUCTION TRACK RECORD</span>
+                    <h2 class="section-title">Enterprise Backend Engineering</h2>
+                    <p class="section-sub">3+ years delivering mission-critical training and workforce workflows in an
+                        Agile enterprise environment.</p>
+                </div>
+
+                <!-- Executive Role Header Card -->
+                <div class="role-banner-card tilt-card scroll-reveal">
+                    <div class="card-glare"></div>
+                    <div class="role-banner-top">
+                        <div>
+                            <div class="company-badge">
+                                <i class="material-icons">business</i>
+                                <span>CAPGEMINI</span>
+                            </div>
+                            <h3 class="role-heading">Sr. Analyst - Java Backend Developer</h3>
+                            <p class="project-subtitle mono">PROJECT: TALENTXFORM (INTERNAL ENTERPRISE PLATFORM)</p>
+                        </div>
+                        <div class="role-meta-pills">
+                            <span class="meta-pill highlight"><i class="material-icons">event</i> Aug 2023 - Nov
+                                2026</span>
+                            <span class="meta-pill"><i class="material-icons">groups</i> 7-9 Member Agile Squad</span>
+                        </div>
+                    </div>
+                    <p class="role-overview">
+                        Architected and maintained core backend services for Capgemini's internal
+                        <strong>TalentXform</strong> application, powering organization-wide employee upskilling,
+                        training batch orchestration, mentor workflows, and automated bulk data ingestion.
+                    </p>
+                </div>
+
+                <!-- Scroll-Scrubbed 3D Vertical Timeline -->
+                <div class="exp-timeline" id="exp-timeline">
+                    <!-- Glowing Scroll-Driven Spine -->
+                    <div class="timeline-track">
+                        <div class="timeline-fill" id="exp-timeline-fill"></div>
+                    </div>
+
+                    <!-- Milestone 1 -->
+                    <div class="timeline-node-row exp-step">
+                        <div class="node-marker"><span>01</span></div>
+                        <div class="exp-card tilt-card">
+                            <div class="card-glare"></div>
+                            <div class="exp-card-head">
+                                <span class="mono exp-tag">MODULE // UPSKILLING ENGINE</span>
+                                <i class="material-icons">school</i>
+                            </div>
+                            <h4>Upskilling &amp; Training Batch Workflows</h4>
+                            <p>Developed and maintained core backend functionalities using <strong>Java, Spring Boot,
+                                    and PostgreSQL</strong> to manage enterprise employee training batches, enrollments,
+                                and mentor-related workflows.</p>
+                            <div class="exp-chips">
+                                <span>Java 8+</span>
+                                <span>Spring Boot</span>
+                                <span>Spring MVC</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 2 -->
+                    <div class="timeline-node-row exp-step">
+                        <div class="node-marker"><span>02</span></div>
+                        <div class="exp-card tilt-card">
+                            <div class="card-glare"></div>
+                            <div class="exp-card-head">
+                                <span class="mono exp-tag">PIPELINE // BULK DATA INGESTION</span>
+                                <i class="material-icons">upload_file</i>
+                            </div>
+                            <h4>Excel Bulk Upload &amp; Central DB Validation</h4>
+                            <p>Engineered automated Excel-based bulk upload pipelines with strict employee ID
+                                verification against the central employee database, preventing malformed records and
+                                streamlining large-scale batch onboarding.</p>
+                            <div class="exp-chips">
+                                <span>Stream API</span>
+                                <span>Collections</span>
+                                <span>Data Validation</span>
+                                <span>Exception Handling</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 3 -->
+                    <div class="timeline-node-row exp-step">
+                        <div class="node-marker"><span>03</span></div>
+                        <div class="exp-card tilt-card">
+                            <div class="card-glare"></div>
+                            <div class="exp-card-head">
+                                <span class="mono exp-tag">SECURITY &amp; PERSISTENCE // REST LAYER</span>
+                                <i class="material-icons">shield</i>
+                            </div>
+                            <h4>JWT-Secured REST APIs &amp; ORM Optimization</h4>
+                            <p>Built scalable REST endpoints supporting CRUD operations, pagination, and dynamic
+                                filtering using <strong>Spring Data JPA &amp; Hibernate</strong>, secured with
+                                <strong>Spring Security and JWT authentication</strong>.
+                            </p>
+                            <div class="exp-chips">
+                                <span>Spring Security</span>
+                                <span>JWT</span>
+                                <span>Spring Data JPA</span>
+                                <span>Hibernate</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 4 -->
+                    <div class="timeline-node-row exp-step">
+                        <div class="node-marker"><span>04</span></div>
+                        <div class="exp-card tilt-card">
+                            <div class="card-glare"></div>
+                            <div class="exp-card-head">
+                                <span class="mono exp-tag">OPERATIONS // PRODUCTION STABILITY</span>
+                                <i class="material-icons">build_circle</i>
+                            </div>
+                            <h4>Production Support, RCA &amp; Quality Gates</h4>
+                            <p>Led production issue triage, root-cause bug resolution, and feature enhancements to
+                                uphold application stability across releases while maintaining code quality standards in
+                                an Agile delivery cycle.</p>
+                            <div class="exp-chips">
+                                <span>SonarQube</span>
+                                <span>Apache Tomcat</span>
+                                <span>Postman</span>
+                                <span>Git &amp; SLF4J</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 4: 3D PROJECT SHOWCASE & NEXUSAI SIMULATOR ================= -->
+        <section id="projects-stage" class="section stage-section" data-stage="NEXUS // 04">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-kicker mono">04 // FEATURED ARCHITECTURE</span>
+                    <h2 class="section-title">Systems &amp; Microservices Showcase</h2>
+                    <p class="section-sub">Production enterprise platforms and distributed AI microservices engineered
+                        with Java &amp; Spring Boot.</p>
+                </div>
+
+                <!-- Dual 3D Project Cards -->
+                <div class="projects-3d-grid">
+                    <!-- Project 1: NexusAI -->
+                    <article class="project-3d-card tilt-card scroll-reveal">
+                        <div class="card-glare"></div>
+                        <div class="project-card-top">
+                            <span class="project-badge ai">INDEPENDENT // MICROSERVICES + AI</span>
+                            <span class="mono project-year">SPRING CLOUD</span>
+                        </div>
+                        <h3 class="project-title">NexusAI - AI-Powered Freelance Marketplace</h3>
+                        <p class="project-desc">
+                            Distributed freelance marketplace backend built on a Spring Boot microservices architecture
+                            with <strong>API Gateway</strong> routing, <strong>Eureka Service Discovery</strong>,
+                            <strong>JWT + RBAC</strong> security, and <strong>Google Gemini API</strong> intelligence
+                            across client, freelancer, and admin workflows.
+                        </p>
+                        <ul class="project-highlights">
+                            <li><i class="material-icons">check_circle</i> AI-driven project scoping, skill extraction
+                                &amp; automated cover letters</li>
+                            <li><i class="material-icons">check_circle</i> Intelligent talent matching &amp; candidate
+                                skill-gap analysis</li>
+                            <li><i class="material-icons">check_circle</i> Role-based access control (Client /
+                                Freelancer / Admin) with MongoDB</li>
+                        </ul>
+                        <div class="project-stack-row">
+                            <span>Java</span>
+                            <span>Spring Boot</span>
+                            <span>Spring Cloud</span>
+                            <span>Eureka</span>
+                            <span>API Gateway</span>
+                            <span>MongoDB</span>
+                            <span>Gemini API</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: TalentXform -->
+                    <article class="project-3d-card tilt-card scroll-reveal">
+                        <div class="card-glare"></div>
+                        <div class="project-card-top">
+                            <span class="project-badge enterprise">CAPGEMINI // ENTERPRISE PLATFORM</span>
+                            <span class="mono project-year">PRODUCTION</span>
+                        </div>
+                        <h3 class="project-title">TalentXform - Workforce Upskilling Engine</h3>
+                        <p class="project-desc">
+                            Mission-critical internal enterprise application supporting employee training batch
+                            orchestration, mentor workflows, and validated bulk data ingestion for Capgemini squads.
+                        </p>
+                        <ul class="project-highlights">
+                            <li><i class="material-icons">check_circle</i> Excel bulk upload engine with central
+                                employee DB ID validation</li>
+                            <li><i class="material-icons">check_circle</i> Paginated, filtered REST APIs built with
+                                Spring Data JPA &amp; Hibernate</li>
+                            <li><i class="material-icons">check_circle</i> Hardened with Spring Security, JWT auth &amp;
+                                SonarQube quality gates</li>
+                        </ul>
+                        <div class="project-stack-row">
+                            <span>Java 8+</span>
+                            <span>Spring Boot</span>
+                            <span>PostgreSQL</span>
+                            <span>Spring Security</span>
+                            <span>JWT</span>
+                            <span>Hibernate</span>
+                            <span>Tomcat</span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Interactive NexusAI Microservices Flow Simulator -->
+                <div class="simulator-shell scroll-reveal" id="nexus-simulator">
+                    <div class="sim-header">
+                        <div>
+                            <div class="sim-kicker mono">
+                                <span class="pulse-dot"></span> INTERACTIVE ARCHITECTURE SANDBOX
+                            </div>
+                            <h3 class="sim-title">NexusAI Request &amp; Gemini Pipeline Simulator</h3>
+                        </div>
+
+                        <div class="sim-controls">
+                            <div class="role-selector" id="sim-role-group" title="Simulate JWT Role Claim">
+                                <button type="button" class="sim-role-btn active" data-role="CLIENT">CLIENT</button>
+                                <button type="button" class="sim-role-btn" data-role="FREELANCER">FREELANCER</button>
+                                <button type="button" class="sim-role-btn" data-role="ADMIN">ADMIN</button>
+                            </div>
+                            <button type="button" id="btn-run-sim" class="btn primary sim-run-btn">
+                                <i class="material-icons">play_arrow</i>
+                                <span>Execute Request</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Endpoint Selector Tabs -->
+                    <div class="sim-endpoints" id="sim-endpoints">
+                        <button type="button" class="endpoint-btn active" data-flow="scope">
+                            <span class="http-method post">POST</span>
+                            <code>/api/v1/ai/scope-project</code>
+                        </button>
+                        <button type="button" class="endpoint-btn" data-flow="match">
+                            <span class="http-method post">POST</span>
+                            <code>/api/v1/ai/match-talent</code>
+                        </button>
+                        <button type="button" class="endpoint-btn" data-flow="gap">
+                            <span class="http-method post">POST</span>
+                            <code>/api/v1/ai/skill-gap</code>
+                        </button>
+                        <button type="button" class="endpoint-btn" data-flow="proposal">
+                            <span class="http-method post">POST</span>
+                            <code>/api/v1/ai/cover-letter</code>
+                        </button>
+                    </div>
+
+                    <!-- 5-Node Distributed Pipeline Visualizer -->
+                    <div class="pipeline-visualizer" id="pipeline-visualizer">
+                        <div class="pipe-node" data-step="0">
+                            <div class="pipe-icon"><i class="material-icons">alt_route</i></div>
+                            <span class="pipe-name">API Gateway</span>
+                            <span class="pipe-sub mono" id="pipe-lat-0">Route &amp; RateLimit</span>
+                        </div>
+                        <div class="pipe-connector">
+                            <div class="pipe-pulse"></div>
+                        </div>
+
+                        <div class="pipe-node" data-step="1">
+                            <div class="pipe-icon"><i class="material-icons">travel_explore</i></div>
+                            <span class="pipe-name">Eureka Server</span>
+                            <span class="pipe-sub mono" id="pipe-lat-1">Service Discovery</span>
+                        </div>
+                        <div class="pipe-connector">
+                            <div class="pipe-pulse"></div>
+                        </div>
+
+                        <div class="pipe-node" data-step="2">
+                            <div class="pipe-icon"><i class="material-icons">vpn_key</i></div>
+                            <span class="pipe-name">JWT &amp; RBAC</span>
+                            <span class="pipe-sub mono" id="pipe-lat-2">Verify Claims</span>
+                        </div>
+                        <div class="pipe-connector">
+                            <div class="pipe-pulse"></div>
+                        </div>
+
+                        <div class="pipe-node" data-step="3">
+                            <div class="pipe-icon"><i class="material-icons">auto_awesome</i></div>
+                            <span class="pipe-name">Gemini AI Service</span>
+                            <span class="pipe-sub mono" id="pipe-lat-3">Inference Engine</span>
+                        </div>
+                        <div class="pipe-connector">
+                            <div class="pipe-pulse"></div>
+                        </div>
+
+                        <div class="pipe-node" data-step="4">
+                            <div class="pipe-icon"><i class="material-icons">dns</i></div>
+                            <span class="pipe-name">MongoDB Cluster</span>
+                            <span class="pipe-sub mono" id="pipe-lat-4">Persist Document</span>
+                        </div>
+                    </div>
+
+                    <!-- Live Request / Response Payload Console -->
+                    <div class="sim-console-grid">
+                        <div class="console-pane">
+                            <div class="console-pane-head mono">
+                                <span>REQUEST PAYLOAD + JWT HEADER</span>
+                                <span id="sim-auth-badge" class="auth-tag">Bearer eyJhbGci... [CLIENT]</span>
+                            </div>
+                            <pre class="console-code mono" id="sim-request-box" data-lenis-prevent></pre>
+                        </div>
+
+                        <div class="console-pane">
+                            <div class="console-pane-head mono">
+                                <span id="sim-status-label">RESPONSE // 200 OK (184ms)</span>
+                                <button type="button" id="btn-copy-json" class="copy-json-btn mono"
+                                    title="Copy Response JSON">
+                                    <i class="material-icons">content_copy</i> Copy
+                                </button>
+                            </div>
+                            <pre class="console-code mono" id="sim-response-box" data-lenis-prevent></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 5: 3D SCROLL-MORPHING LAYER DECK ================= -->
+        <section id="layers-stage" class="section stage-section" data-stage="LAYERS // 05">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-kicker mono">05 // ARCHITECTURAL DEPTH</span>
+                    <h2 class="section-title">3D Backend Engineering Stack</h2>
+                    <p class="section-sub">Scroll to rotate and separate the 4 production layers in 3D space-or select
+                        any tier to inspect its design responsibilities.</p>
+                </div>
+
+                <div class="layer-deck-layout" id="layer-deck-trigger">
+                    <!-- Left: Interactive 3D Perspective Layer Stack -->
+                    <div class="deck-3d-viewport">
+                        <div class="deck-3d-stack" id="deck-3d-stack">
+                            <div class="deck-3d-card active" data-layer="0" data-color="#38bdf8">
+                                <div class="deck-card-head mono">
+                                    <span>TIER 01 // EDGE &amp; REST</span>
+                                    <i class="material-icons">api</i>
+                                </div>
+                                <h4>RESTful APIs &amp; Domain Logic</h4>
+                                <p>Spring Boot • Spring MVC • Pagination • Filtering</p>
+                            </div>
+
+                            <div class="deck-3d-card" data-layer="1" data-color="#10b981">
+                                <div class="deck-card-head mono">
+                                    <span>TIER 02 // ZERO-TRUST</span>
+                                    <i class="material-icons">lock</i>
+                                </div>
+                                <h4>Authentication &amp; Role Governance</h4>
+                                <p>Spring Security • JWT Tokens • RBAC Authorization</p>
+                            </div>
+
+                            <div class="deck-3d-card" data-layer="2" data-color="#818cf8">
+                                <div class="deck-card-head mono">
+                                    <span>TIER 03 // DATA &amp; INGESTION</span>
+                                    <i class="material-icons">storage</i>
+                                </div>
+                                <h4>Persistence &amp; Bulk Validation</h4>
+                                <p>PostgreSQL • MySQL • MongoDB • JPA / Hibernate</p>
+                            </div>
+
+                            <div class="deck-3d-card" data-layer="3" data-color="#f59e0b">
+                                <div class="deck-card-head mono">
+                                    <span>TIER 04 // CLOUD &amp; AI</span>
+                                    <i class="material-icons">hub</i>
+                                </div>
+                                <h4>Microservices &amp; Gemini AI</h4>
+                                <p>Spring Cloud • Eureka • API Gateway • Gemini API</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Active Layer Deep-Dive Inspector -->
+                    <div class="deck-inspector tilt-card" id="deck-inspector">
+                        <div class="card-glare"></div>
+                        <div class="inspector-top mono">
+                            <span id="inspector-tier-badge">TIER 01 // EDGE &amp; REST</span>
+                            <span class="inspector-status">ACTIVE LAYER</span>
+                        </div>
+                        <h3 id="inspector-title">RESTful APIs &amp; Domain Business Logic</h3>
+                        <p id="inspector-desc" class="inspector-desc">
+                            Designing clean, predictable controller-service-repository pipelines in Java and Spring Boot
+                            with structured exception handling, dynamic filtering, and paginated endpoints for
+                            enterprise frontends.
+                        </p>
+                        <div class="inspector-metrics" id="inspector-metrics"></div>
+                        <div class="inspector-nav-dots" id="inspector-dots">
+                            <button type="button" class="deck-dot active" data-layer="0">01</button>
+                            <button type="button" class="deck-dot" data-layer="1">02</button>
+                            <button type="button" class="deck-dot" data-layer="2">03</button>
+                            <button type="button" class="deck-dot" data-layer="3">04</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 6: CREDENTIALS & CONTACT CONSOLE ================= -->
+        <section id="contact-stage" class="section stage-section" data-stage="SYNC // 06">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-kicker mono">06 // CREDENTIALS &amp; HANDSHAKE</span>
+                    <h2 class="section-title">Let's Architect Something Resilient</h2>
+                    <p class="section-sub">Open to Java Backend, Spring Boot Microservices, and Full-Stack engineering
+                        opportunities.</p>
+                </div>
+
+                <!-- Education & Languages Cards -->
+                <div class="credentials-grid">
+                    <article class="cred-card tilt-card scroll-reveal">
+                        <div class="card-glare"></div>
+                        <div class="cred-head mono">
+                            <i class="material-icons">school</i>
+                            <span>ACADEMIC FOUNDATION</span>
+                        </div>
+                        <h3>Bachelor of Engineering (B.E.)</h3>
+                        <p class="cred-major">Computer Science &amp; Engineering</p>
+                        <div class="cred-meta mono">
+                            <span id="edu-college-display">Engineering University</span>
+                            <span>•</span>
+                            <span id="edu-year-display">Graduated</span>
+                        </div>
+                    </article>
+
+                    <article class="cred-card tilt-card scroll-reveal">
+                        <div class="card-glare"></div>
+                        <div class="cred-head mono">
+                            <i class="material-icons">translate</i>
+                            <span>COMMUNICATION &amp; LANGUAGES</span>
+                        </div>
+                        <h3>Multilingual Collaboration</h3>
+                        <div class="lang-list">
+                            <div class="lang-row">
+                                <span class="lang-name">English</span>
+                                <span class="lang-tag mono">Professional Technical</span>
+                            </div>
+                            <div class="lang-row">
+                                <span class="lang-name">Hindi</span>
+                                <span class="lang-tag mono">Fluent</span>
+                            </div>
+                            <div class="lang-row">
+                                <span class="lang-name">Marathi</span>
+                                <span class="lang-tag mono">Native</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Interactive Contact & Resume Console -->
+                <div class="contact-console-grid scroll-reveal">
+                    <!-- Left: Direct Channels & Resume Dossier Trigger -->
+                    <div class="console-info-card">
+                        <div class="mono console-kicker">DIRECT_ENDPOINTS // READY</div>
+                        <h3>Connect Directly</h3>
+                        <p class="console-sub">Copy contact endpoints in one click or open the formatted resume dossier
+                            to print or save as PDF.</p>
+
+                        <div class="endpoint-list">
+                            <div class="contact-endpoint-row">
+                                <div class="endpoint-left">
+                                    <i class="material-icons">location_on</i>
+                                    <div>
+                                        <span class="ep-label mono">LOCATION</span>
+                                        <strong id="contact-location-val">Pune, Maharashtra</strong>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="contact-endpoint-row">
+                                <div class="endpoint-left">
+                                    <i class="material-icons">email</i>
+                                    <div>
+                                        <span class="ep-label mono">EMAIL</span>
+                                        <strong id="contact-email-val">mangesh.deshpande@example.com</strong>
+                                    </div>
+                                </div>
+                                <button type="button" id="btn-copy-email" class="mini-copy-btn mono">
+                                    <i class="material-icons">content_copy</i> Copy
+                                </button>
+                            </div>
+
+                            <div class="contact-endpoint-row">
+                                <div class="endpoint-left">
+                                    <i class="material-icons">call</i>
+                                    <div>
+                                        <span class="ep-label mono">PHONE</span>
+                                        <strong id="contact-phone-val">+91 00000 00000</strong>
+                                    </div>
+                                </div>
+                                <button type="button" id="btn-copy-phone" class="mini-copy-btn mono">
+                                    <i class="material-icons">content_copy</i> Copy
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="dossier-actions">
+                            <button type="button" id="btn-open-resume" class="btn primary magnetic-btn">
+                                <i class="material-icons">visibility</i>
+                                <span>Preview Resume</span>
+                            </button>
+                            <a id="btn-download-resume" href="Mangesh_Deshpande_Resume.pdf" download
+                                class="btn secondary magnetic-btn">
+                                <i class="material-icons">download</i>
+                                <span>Download PDF</span>
+                            </a>
+                            <a id="contact-linkedin-link" href="#" target="_blank" rel="noopener"
+                                class="btn secondary magnetic-btn">
+                                <i class="material-icons">open_in_new</i>
+                                <span>LinkedIn</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right: Quick Dispatch Form -->
+                    <form id="contact-dispatch-form" class="dispatch-form-card">
+                        <div class="mono console-kicker">DISPATCH_MESSAGE // CLIENT-SIDE</div>
+                        <h3>Send a Quick Note</h3>
+
+                        <div class="form-row-2">
+                            <div class="field-box">
+                                <label for="sender-name" class="mono">YOUR NAME</label>
+                                <input type="text" id="sender-name" placeholder="Recruiter / Engineering Lead" required>
+                            </div>
+                            <div class="field-box">
+                                <label for="sender-subject" class="mono">TOPIC</label>
+                                <select id="sender-subject">
+                                    <option value="Java Backend Opportunity">Java Backend Opportunity</option>
+                                    <option value="Spring Boot / Microservices Role">Spring Boot / Microservices Role
+                                    </option>
+                                    <option value="Project Collaboration">Project Collaboration</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field-box">
+                            <label for="sender-message" class="mono">PAYLOAD MESSAGE</label>
+                            <textarea id="sender-message" rows="4"
+                                placeholder="Hi Mangesh, we'd love to discuss a backend engineering role..."
+                                required></textarea>
+                        </div>
+
+                        <div class="dispatch-btns">
+                            <button type="submit" class="btn primary">
+                                <i class="material-icons">send</i>
+                                <span>Launch Email Client</span>
+                            </button>
+                            <button type="button" id="btn-copy-pitch" class="btn secondary">
+                                <i class="material-icons">content_copy</i>
+                                <span>Copy Formatted Message</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <footer class="portfolio-footer mono">
+                    <span>© 2026 MANGESH DESHPANDE</span>
+                    <span>JAVA • SPRING BOOT • DISTRIBUTED SYSTEMS</span>
+                </footer>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= RESUME PDF VIEWER MODAL ================= -->
+    <div id="resume-modal" class="resume-modal-backdrop hidden" role="dialog" aria-modal="true" data-lenis-prevent>
+        <div class="resume-modal-shell" data-lenis-prevent>
+            <div class="resume-modal-toolbar">
+                <span class="mono" style="font-size:12px;color:var(--primary);">RESUME_PDF // MANGESH_DESHPANDE</span>
+                <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+                    <a id="btn-newtab-resume" href="Mangesh_Deshpande_Resume.pdf" target="_blank" rel="noopener"
+                        class="btn secondary" style="padding:7px 12px;font-size:12px;">
+                        <i class="material-icons" style="font-size:16px;">open_in_new</i> Open Tab
+                    </a>
+                    <a id="btn-modal-download-resume" href="Mangesh_Deshpande_Resume.pdf" download class="btn primary"
+                        style="padding:7px 12px;font-size:12px;">
+                        <i class="material-icons" style="font-size:16px;">download</i> Download PDF
+                    </a>
+                    <button type="button" id="btn-close-resume" class="icon-btn" title="Close">
+                        <i class="material-icons">close</i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="pdf-viewer-frame-wrap">
+                <iframe id="resume-pdf-frame" src="Mangesh_Deshpande_Resume.pdf#view=FitH"
+                    title="Mangesh Deshpande Resume PDF" class="resume-pdf-frame"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Libraries: Three.js, GSAP + ScrollTrigger, Lenis, Anime.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
